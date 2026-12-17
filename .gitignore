@@ -24,4 +24,5 @@ htmlcov/
 
 # Local audit output (the committed example report lives in examples/output/)
 audit_report.xlsx
+!examples/output/audit_report.xlsx
 *.local.xlsx
