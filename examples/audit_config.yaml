@@ -1,0 +1,10 @@
+# Audit thresholds for payroll-timesheet-auditor.
+# Copy this file, edit the values, then pass it with: --config my_config.yaml
+# The same settings can be written as JSON (see audit_config.json).
+
+daily_overtime_hours: 8.0     # hours per day before daily overtime starts
+weekly_overtime_hours: 40.0   # hours per ISO week before weekly overtime starts
+night_start: "22:00"          # night window start (24h HH:MM)
+night_end: "06:00"            # night window end; may wrap past midnight
+max_shift_hours: 16.0         # a single shift longer than this is flagged (E006)
+weekend_days: [sat, sun]      # inline list of weekday names or numbers (0 = Monday)

@@ -1,0 +1,8 @@
+{
+  "daily_overtime_hours": 8.0,
+  "weekly_overtime_hours": 40.0,
+  "night_start": "22:00",
+  "night_end": "06:00",
+  "max_shift_hours": 16.0,
+  "weekend_days": ["sat", "sun"]
+}
